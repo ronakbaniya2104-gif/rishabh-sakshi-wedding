@@ -1,0 +1,8 @@
+PHOTO UPDATE
+
+All photo placements in the invitation are now populated: 3 portrait/couple images and 8 ceremony illustrations (11 total).
+
+Portraits: public/photos/bride.jpg, groom.jpg, couple.jpg
+Events: public/photos/events/*.webp
+
+The event illustrations are coordinated artistic visuals, not actual event photographs.
